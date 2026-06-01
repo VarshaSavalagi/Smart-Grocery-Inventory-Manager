@@ -356,8 +356,6 @@ Local: http://localhost:5173
 
 # 📸 Screenshots
 
-Include the following screenshots in the repository:
-
 ## Authentication
 
 - Register Page
@@ -366,16 +364,19 @@ Include the following screenshots in the repository:
 - Login Page
 ![alt text](<Screenshot 2026-05-30 234509.png>)
 
+
 ## Dashboard
 
 - Dashboard Overview
 ![alt text](<Screenshot 2026-05-31 001600.png>)
+
 
 ## Inventory
 
 ![alt text](<Screenshot 2026-05-31 001629.png>)
 
 ---
+
 
 # 🎯 Learning Outcomes
 ### Frontend Development
